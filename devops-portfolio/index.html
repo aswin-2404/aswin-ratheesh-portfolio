@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aswin Ratheesh | DevOps, Cloud &amp; SRE Engineer</title>
+<meta name="description" content="DevOps and cloud engineer building CI/CD pipelines, Terraform-managed AWS infrastructure, Kubernetes deployments and observability stacks.">
+<meta property="og:title" content="Aswin Ratheesh | DevOps, Cloud &amp; SRE Engineer">
+<meta property="og:description" content="CI/CD, Infrastructure as Code, Kubernetes and observability on AWS.">
+<link rel="canonical" href="https://aswinratheesh.com/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Aswin Ratheesh">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aswinratheesh.com/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aswin Ratheesh",
+  "jobTitle": "DevOps Engineer",
+  "url": "https://aswinratheesh.com/",
+  "address": {"@type": "PostalAddress", "addressLocality": "Bangalore", "addressCountry": "IN"},
+  "sameAs": ["https://github.com/aswin-2404", "https://www.linkedin.com/in/aswin-ratheesh"],
+  "knowsAbout": ["DevOps", "AWS", "Kubernetes", "Docker", "Terraform", "Ansible", "Jenkins", "CI/CD", "Prometheus", "Grafana", "Site Reliability Engineering"]
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307111a'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%2322d3ee' font-family='monospace'>&gt;_</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">aswin<span>@</span>prod:~$</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">menu</button>
+    <ul class="links" id="links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">stack</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li class="dd">
+        <button type="button" class="ddbtn" aria-haspopup="true" aria-expanded="false">resume ▾</button>
+        <div class="ddmenu" role="menu"></div>
+      </li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="status"><span class="dot"></span>fresher · open to entry-level DevOps / Cloud / SRE roles · Bangalore · relocation OK</div>
+      <h1>Aswin Ratheesh</h1>
+      <div class="role" id="role" aria-label="DevOps Engineer"></div>
+      <p class="lead">I build the delivery path between a commit and production: Jenkins pipelines, Terraform-managed AWS infrastructure, Kubernetes deployments and Prometheus/Grafana monitoring that shows problems before users do.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact" data-track="cta_hire">Get in touch</a>
+        <div class="dd">
+          <button type="button" class="btn ddbtn" aria-haspopup="true" aria-expanded="false">Resume ▾</button>
+          <div class="ddmenu" role="menu"></div>
+        </div>
+        <a class="btn" href="https://github.com/aswin-2404" target="_blank" rel="noopener" data-track="github_click">GitHub</a>
+      </div>
+    </div>
+
+    <div class="term" aria-label="Animated CI/CD pipeline">
+      <div class="term-bar"><i></i><i></i><i></i><b>pipeline: release-main</b></div>
+      <div class="stages" id="stages">
+        <div class="stage"><span class="ic"></span><span>git push → webhook</span><small></small></div>
+        <div class="stage"><span class="ic"></span><span>maven build &amp; test</span><small></small></div>
+        <div class="stage"><span class="ic"></span><span>docker build &amp; push</span><small></small></div>
+        <div class="stage"><span class="ic"></span><span>terraform plan / apply</span><small></small></div>
+        <div class="stage"><span class="ic"></span><span>kubectl rollout</span><small></small></div>
+        <div class="stage"><span class="ic"></span><span>grafana health check</span><small></small></div>
+      </div>
+      <div class="log" id="log">$ waiting for trigger…</div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about"><div class="wrap">
+  <div class="sh reveal"><h2>About</h2><code>cat about.md</code></div>
+  <div class="about reveal">
+    <div>
+      <p>I'm a DevOps engineer focused on automation, repeatable infrastructure and release reliability. My work covers the full path: provisioning AWS with Terraform, configuring servers with Ansible, shipping containers to Kubernetes and watching them with Prometheus and Grafana.</p>
+      <p>At StarAgile I built CI/CD pipelines, containerised applications and cut manual server setup time by 80%. I'm looking for a DevOps, Cloud or SRE team where I can take on real production responsibility and keep learning from on-call, incidents and post-mortems.</p>
+    </div>
+    <div class="facts">
+      <div><span>focus</span><b>CI/CD · IaC · K8s</b></div>
+      <div><span>cloud</span><b>AWS</b></div>
+      <div><span>education</span><b>BCA, Kannur Univ.</b></div>
+      <div><span>location</span><b>Bangalore</b></div>
+      <div><span>languages</span><b>EN · HI · ML</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="sh reveal"><h2>Stack</h2><code>ls ./tools</code></div>
+  <div class="tabs reveal" role="tablist" id="tabs"></div>
+  <div class="chips reveal" id="chips" aria-live="polite"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="sh reveal"><h2>Experience</h2><code>git log --career</code></div>
+  <div class="tl reveal">
+    <div class="job">
+      <h3>DevOps Engineer Intern</h3>
+      <div class="meta">StarAgile, Bangalore (Remote) · Mar 2025 – Sep 2025</div>
+      <ul>
+        <li><b>Infrastructure as Code:</b> automated provisioning with Terraform and Ansible, cutting manual server setup time by 80%.</li>
+        <li><b>CI/CD:</b> built Jenkins pipelines with Maven and GitHub to automate build, test and deployment.</li>
+        <li><b>Containers:</b> containerised applications with Docker and deployed them to Kubernetes for scalable microservices, including rollouts, rollbacks and replica scaling.</li>
+        <li><b>Observability:</b> set up Prometheus and Grafana monitoring and alerting to improve visibility and reduce downtime.</li>
+        <li><b>AWS operations:</b> worked with EC2, IAM, RDS, EFS, S3, Auto Scaling, ELB, Route 53, SNS and SQS for highly available setups.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sh reveal"><h2>Projects</h2><code>kubectl get projects</code></div>
+  <div class="grid reveal" id="grid">
+    <button class="card" aria-expanded="false" data-name="financeme">
+      <h3>FinanceMe</h3><div class="tag">Banking · Microservices on AWS &amp; Kubernetes</div>
+      <p>End-to-end delivery of a containerised banking application onto Kubernetes.</p>
+      <div class="more"><div><ul>
+        <li>AWS infrastructure provisioned with Terraform</li>
+        <li>Jenkins pipelines integrated with Git and Maven</li>
+        <li>Docker images deployed as Kubernetes workloads</li>
+        <li>Prometheus and Grafana for monitoring</li>
+      </ul></div></div>
+      <div class="stack"><span>AWS EC2</span><span>Terraform</span><span>Ansible</span><span>Jenkins</span><span>Docker</span><span>Kubernetes</span><span>Prometheus</span><span>Grafana</span></div>
+      <div class="hint">click to expand</div>
+    </button>
+    <button class="card" aria-expanded="false" data-name="healthcare">
+      <h3>HealthCare</h3><div class="tag">Healthcare · Infrastructure automation</div>
+      <p>Repeatable multi-environment infrastructure, defined as code.</p>
+      <div class="more"><div><ul>
+        <li>Terraform modules for VPC, subnets and EC2</li>
+        <li>Ansible roles for consistent server configuration</li>
+        <li>Shorter environment setup time</li>
+        <li>Monitoring with Prometheus and Grafana</li>
+      </ul></div></div>
+      <div class="stack"><span>AWS</span><span>Terraform</span><span>Ansible</span><span>Docker</span><span>Kubernetes</span><span>Shell</span></div>
+      <div class="hint">click to expand</div>
+    </button>
+    <button class="card" aria-expanded="false" data-name="insureme">
+      <h3>InsureMe</h3><div class="tag">Insurance · CI/CD &amp; containerisation</div>
+      <p>Automated build-to-deploy pipeline for a containerised application.</p>
+      <div class="more"><div><ul>
+        <li>Jenkins, GitHub and Maven pipeline for automated delivery</li>
+        <li>Application packaged and run with Docker</li>
+        <li>Prometheus and Grafana for system visibility</li>
+      </ul></div></div>
+      <div class="stack"><span>Jenkins</span><span>GitHub</span><span>Maven</span><span>Docker</span><span>Kubernetes</span><span>Prometheus</span><span>Grafana</span></div>
+      <div class="hint">click to expand</div>
+    </button>
+  </div>
+  <p class="reveal" style="margin-top:22px;font-family:var(--mono);font-size:.82rem;color:var(--mute)">Source and configs: <a href="https://github.com/aswin-2404" target="_blank" rel="noopener" data-track="github_click" style="color:var(--cyan)">github.com/aswin-2404</a></p>
+</div></section>
+
+<section id="resume"><div class="wrap">
+  <div class="sh reveal"><h2>Resume</h2><code>ls ./resumes</code></div>
+  <p class="rnote reveal">Four versions of the same experience, each tailored to a role type. Open the one that matches the position.</p>
+  <div class="rgrid reveal">
+    <div class="rcard">
+      <h3>AWS DevOps Engineer</h3><div class="for">for cloud and AWS-focused roles</div>
+      <ul><li>3x faster deployments</li><li>35% fewer failed deployments</li><li>80% less manual server setup</li><li>CloudFormation, CloudWatch, Helm</li></ul>
+      <div class="ract">
+        <a class="btn primary" href="resumes/Aswin_Ratheesh_AWS_DevOps_Engineer_Resume.pdf" target="_blank" rel="noopener" data-track="resume_aws">View</a>
+        <a class="btn" href="resumes/Aswin_Ratheesh_AWS_DevOps_Engineer_Resume.pdf" download data-track="resume_aws_download">Download</a>
+      </div>
+    </div>
+    <div class="rcard">
+      <h3>DevOps Engineer</h3><div class="for">for general DevOps and platform roles</div>
+      <ul><li>CI/CD with Jenkins and GitHub</li><li>Terraform modules and Ansible roles</li><li>Kubernetes (EKS) with zero-downtime rollouts</li><li>Environment setup from days to under an hour</li></ul>
+      <div class="ract">
+        <a class="btn primary" href="resumes/Aswin_Ratheesh_DevOps_Engineer_Resume.pdf" target="_blank" rel="noopener" data-track="resume_devops">View</a>
+        <a class="btn" href="resumes/Aswin_Ratheesh_DevOps_Engineer_Resume.pdf" download data-track="resume_devops_download">Download</a>
+      </div>
+    </div>
+    <div class="rcard">
+      <h3>Site Reliability Engineer</h3><div class="for">for SRE and reliability roles</div>
+      <ul><li>3 hours less downtime per month</li><li>40% fewer Kubernetes node failures</li><li>70% faster rollbacks (blue-green)</li><li>Prometheus, Grafana, RCA, toil reduction</li></ul>
+      <div class="ract">
+        <a class="btn primary" href="resumes/Aswin_Ratheesh_SRE_Resume.pdf" target="_blank" rel="noopener" data-track="resume_sre">View</a>
+        <a class="btn" href="resumes/Aswin_Ratheesh_SRE_Resume.pdf" download data-track="resume_sre_download">Download</a>
+      </div>
+    </div>
+    <div class="rcard">
+      <h3>Technical Support Executive</h3><div class="for">for technical support and operations roles</div>
+      <ul><li>Incident triage and root cause analysis</li><li>AWS, Linux, Docker and Kubernetes troubleshooting</li><li>Proactive alerting with Prometheus and ELK</li><li>ITIL-aligned ticket and change management</li></ul>
+      <div class="ract">
+        <a class="btn primary" href="resumes/Aswin_Ratheesh_Technical_Support_Executive_Resume.pdf" target="_blank" rel="noopener" data-track="resume_support">View</a>
+        <a class="btn" href="resumes/Aswin_Ratheesh_Technical_Support_Executive_Resume.pdf" download data-track="resume_support_download">Download</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="sh reveal"><h2>Contact</h2><code>./send-message.sh</code></div>
+  <div class="contact reveal">
+    <div>
+      <p>Hiring for an entry-level DevOps, Cloud or SRE role, or have an internship or trainee opening? I'm a fresher ready to start, and happy to walk through my projects or take an assessment. Send a message and I'll reply by email.</p>
+      <div class="chan">
+        <button type="button" id="copyMail" data-track="email_copy"><span>email</span><b id="mailTxt"></b></button>
+        <a href="https://www.linkedin.com/in/aswin-ratheesh" target="_blank" rel="noopener" data-track="linkedin_click"><span>linkedin</span><b>aswin-ratheesh</b></a>
+        <a href="https://github.com/aswin-2404" target="_blank" rel="noopener" data-track="github_click"><span>github</span><b>aswin-2404</b></a>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div class="f"><label for="name">name</label><input id="name" name="name" required autocomplete="name"></div>
+        <div class="f"><label for="email">email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="f"><label for="topic">reason</label>
+        <select id="topic" name="topic"><option>Fresher / entry-level DevOps role</option><option>Trainee or internship opportunity</option><option>Interview or assessment invite</option><option>Questions about my projects</option><option>Other</option></select></div>
+      <div class="f"><label for="message">message</label><textarea id="message" name="message" required></textarea></div>
+      <button class="btn primary" id="send" type="submit">Send message</button>
+      <div id="msg" role="status"></div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Aswin Ratheesh</span><span>DevOps · Cloud · SRE</span></div></footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
